@@ -1,0 +1,86 @@
+{
+  "original_rows": 273284,
+  "nuclear_2023_start_rows": 28398,
+  "nuclear_2023_unique_identifiants": 14697,
+  "latest_event_rows": 14697,
+  "latest_unique_names": 56,
+  "latest_unique_name_start_end": 14688,
+  "paper_claimed_events": 4414,
+  "existing_join_unique_outage_rows": 4423,
+  "fused_monthly_rows": 987,
+  "training_rows": 701,
+  "available_test_rows": 286,
+  "available_test_months": [
+    10,
+    11
+  ],
+  "feature_count": 27,
+  "pca_explained_variance": 0.9347296174639677,
+  "holdout_metrics": [
+    {
+      "Model": "Random Forest",
+      "RMSE": 145.9669198502714,
+      "MAE": 75.98810541690597,
+      "R2": 0.8258987707823999
+    },
+    {
+      "Model": "k-NN",
+      "RMSE": 204.7457895320078,
+      "MAE": 125.06410327632129,
+      "R2": 0.6574508383810178
+    },
+    {
+      "Model": "XGBoost",
+      "RMSE": 159.1558296921605,
+      "MAE": 76.84466552734375,
+      "R2": 0.7930154204368591
+    }
+  ],
+  "cross_validation": [
+    {
+      "Model": "Random Forest",
+      "CV_RMSE_mean": 302.2587868457276,
+      "CV_MAE_mean": 222.85803789503416,
+      "CV_R2_mean": 0.2764910232380411
+    },
+    {
+      "Model": "k-NN",
+      "CV_RMSE_mean": 291.2652905687219,
+      "CV_MAE_mean": 209.14111925281978,
+      "CV_R2_mean": 0.32946115153036415
+    },
+    {
+      "Model": "XGBoost",
+      "CV_RMSE_mean": 372.3157748006301,
+      "CV_MAE_mean": 272.4388397216797,
+      "CV_R2_mean": -0.11038385629653931
+    }
+  ],
+  "clustering": [
+    {
+      "k": 3,
+      "silhouette": 0.23002182331058899,
+      "davies_bouldin": 1.6672247135035103
+    },
+    {
+      "k": 4,
+      "silhouette": 0.2680449305847169,
+      "davies_bouldin": 1.5006957396763163
+    },
+    {
+      "k": 5,
+      "silhouette": 0.2864174352021355,
+      "davies_bouldin": 1.5875769923722203
+    },
+    {
+      "k": 6,
+      "silhouette": 0.32443168969190384,
+      "davies_bouldin": 1.4007644475764278
+    },
+    {
+      "k": 7,
+      "silhouette": 0.3518144719570828,
+      "davies_bouldin": 1.278207134140373
+    }
+  ]
+}
